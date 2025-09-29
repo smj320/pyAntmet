@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <title>data</title>
+    <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </head>
+    <style>
+        ul {
+            list-style-type: none; /* デフォルトの黒い点 (bullet) を非表示にする */
+            /* padding-left: 0; */
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="small">
+        <div class="row">
+            <div class="col-md-3">
+                <ul>
+                    <li>
+<i class='far fa-folder'></i>
+Chondrite
+<ul>
+<li>
+<i class='far fa-folder'></i>
+Carbonaceous
+<ul>
+<li>
+<a href='#' id='CI' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+CI
+</a>
+<li>
+<a href='#' id='CM' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+CM
+</a>
+<li>
+<a href='#' id='CO' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+CO
+</a>
+<li>
+<a href='#' id='CV' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+CV
+</a>
+<li>
+<a href='#' id='CK' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+CK
+</a>
+<li>
+<a href='#' id='CR' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+CR
+</a>
+<li>
+<a href='#' id='CH' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+CH
+</a>
+</ul>
+<li>
+<i class='far fa-folder'></i>
+Ordinary
+<ul>
+<li>
+<a href='#' id='H' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+H
+</a>
+<li>
+<a href='#' id='L' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+L
+</a>
+<li>
+<a href='#' id='LL' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+LL
+</a>
+</ul>
+<li>
+<i class='far fa-folder'></i>
+E chondrite
+<ul>
+<li>
+<a href='#' id='EH' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+EH
+</a>
+<li>
+<a href='#' id='EL' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+EL
+</a>
+</ul>
+<li>
+<a href='#' id='R chondrite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+R chondrite
+</a>
+<li>
+<a href='#' id='Ungrouped' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Ungrouped
+</a>
+</ul>
+
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <ul><li>
+<i class='far fa-folder'></i>
+Primitive achondrite
+<ul>
+<li>
+<a href='#' id='Ureilite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Ureilite
+</a>
+<li>
+<a href='#' id='Brachinite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Brachinite
+</a>
+<li>
+<a href='#' id='Acapulcoite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Acapulcoite
+</a>
+<li>
+<a href='#' id='Lodranite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Lodranite
+</a>
+<li>
+<a href='#' id='Winoite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Winoite
+</a>
+<li>
+<a href='#' id='Ungrouped' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Ungrouped
+</a>
+</ul>
+</ul>
+            </div>
+            <div class="col-md-3">
+                <ul><li>
+<i class='far fa-folder'></i>
+Achondrite
+<ul>
+<li>
+<a href='#' id='Angrite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Angrite
+</a>
+<li>
+<a href='#' id='Aubrite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Aubrite
+</a>
+<li>
+<i class='far fa-folder'></i>
+HED
+<ul>
+<li>
+<a href='#' id='Eucrite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Eucrite
+</a>
+<li>
+<a href='#' id='Diogenite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Diogenite
+</a>
+<li>
+<a href='#' id='Howardite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Howardite
+</a>
+</ul>
+<li>
+<a href='#' id='Mesosiderite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Mesosiderite
+</a>
+<li>
+<a href='#' id='Pallasite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Pallasite
+</a>
+<li>
+<a href='#' id='Iron' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Iron
+</a>
+<li>
+<a href='#' id='Lunar' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Lunar
+</a>
+<li>
+<i class='far fa-folder'></i>
+Martian
+<ul>
+<li>
+<a href='#' id='Shergottite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Shergottite
+</a>
+<li>
+<a href='#' id='Nakhlite' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Nakhlite
+</a>
+</ul>
+<li>
+<a href='#' id='Ungrouped' onclick='meteo_class(this); return false;'>
+<i class='far fa-file'></i>
+Ungrouped
+</a>
+</ul>
+</ul>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+        crossorigin="anonymous"></script>
+<script>
+    function meteo_class(x) {
+        alert(x.id);
+    }
+</script>
+</body>
+</html>
